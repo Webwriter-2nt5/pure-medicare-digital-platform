@@ -1,0 +1,15 @@
+{
+    "name": "Pure Medicare",
+      "description": "Clinical Excellence in Dhaka. A modern solution for hair fall & skin problems.",
+        "url": "https://puremedicare.com",  // placeholder, replace after domain purchase
+          "telephone": "+880 1XXX-XXXXXX",
+            "address": {
+                "streetAddress": "House #XX, Road #XX",
+                    "addressLocality": "Dhaka",
+                        "addressCountry": "BD"
+                          },
+                            "sameAs": [
+                                "https://instagram.com/pure.medicare",
+                                    "https://facebook.com/profile.php?id=61580766749493"
+                                      ]
+                                      }
